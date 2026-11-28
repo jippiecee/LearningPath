@@ -36,7 +36,7 @@ Pernah ga kalian ngebayangin gimana kita bisa akses instagram? atau gimana kita 
 
 setiap kalian buka ig, tiktok, atau bahkan youtube, kalian sebenarnya selalu ngirim data. kita ( client ) bisa sebut aktivitas itu sebagai request. 
 
-contohnya ketika lu lagi ngestalk ig orang yang lu suka, lu itu ngirim request ke server ( instagram ) lewat internet untuk mendapatkan profile dari orang yang lu suka dan nantinya server, bakal balik ngirim data profile akun orang yang lu suka, proses itu terjadi terus menerus.
+contohnya ketika lu lagi ngestalk ig orang yang lu suka, lu sebenarnya ngirim request ke server ( instagram ) lewat internet untuk mendapatkan profile dia yang nantinya server, bakal balik ngirim data profile orang itu. Datanya bakal lu terima dan akan tampil di aplikasi device lu. Proses itu terjadi terus menerus.
 
 Proses pengiriman request dan penerimaan response ini disebut **Request-Response Cycle**.
 
