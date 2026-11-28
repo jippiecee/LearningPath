@@ -1,5 +1,3 @@
-Dokumen ini merupakan kumpulan catatan, materi pembelajaran, pertanyaan, pemikiran, dan berbagai kasus yang berkaitan dengan dunia teknologi, khususnya software development dan application security.
-
 Dokumen ini dibuat sebagai tempat untuk mencatat, memahami, dan mendalami berbagai konsep yang aku pelajari. Tidak hanya berisi teori, tetapi juga penjelasan menggunakan pemahamanku sendiri, contoh penerapan, analisis kasus, serta hal-hal yang masih ingin aku cari tahu lebih lanjut kedepanya.
 
 Melalui dokumentasi ini, aku berharap dapat membangun pemahaman yang lebih kuat, memperluas wawasan, dan melihat perkembangan proses belajarku dari waktu ke waktu.
