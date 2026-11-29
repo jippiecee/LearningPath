@@ -1,4 +1,4 @@
-# LearningJournal
+# Learning
 
 Halo, aku **Hanif Ibrahim Umbara**. Buat kalian yang lagi baca dokumentasi ini, selamat datang! 👋
 
@@ -18,7 +18,7 @@ Aku masih belajar, jadi masukan dari kalian berharga banget. Semoga bermanfaat b
 
 ---
 
-##catatan
+## Catatan
 
 Semua dokumentasi ditulis menggunakan format tanggal : DDMMYY
 Selamat membaca!!
