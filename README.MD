@@ -16,7 +16,9 @@ Aku masih belajar, jadi masukan dari kalian berharga banget. Semoga bermanfaat b
 - YouTube: [Hanif Ibrahim](https://youtube.com/@hanifibrahim)
 - Email: theumbara@gmail.com
 
-##scatatan
+---
+
+##catatan
 
 Semua dokumentasi ditulis menggunakan format tanggal : DDMMYY
 Selamat membaca!!
