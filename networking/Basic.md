@@ -63,7 +63,7 @@ Tadi kita udah tau ada Request-Response Cycle, tapi data itu nggak langsung lomp
 Jadi kalau digambar alurnya kira-kira: HP kita → sinyal radio → AP → kabel → switch → router → ISP → baru ke internet.
 
 
-
+---
 
 
 <p align="center">
