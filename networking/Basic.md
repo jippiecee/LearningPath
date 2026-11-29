@@ -46,6 +46,22 @@ jadi jangan kira kalian ngirim data itu cuman setiap kalian posting SG, Ngirim f
 
 nah proses pengiriman data ini juga ga terjadi secara langsung, Agar data bisa sampai dari perangkat client menuju server aplikasi yang dituju, ada serangkaian proses komunikasi yang terjadi, dan banyak perangkat jaringan yang dibutuhkan
 
+*301126*
+
+**Perangkat yang bikin data bisa sampai**
+
+Tadi kita udah tau ada Request-Response Cycle, tapi data itu nggak langsung lompat dari laptop lu ke server Instagram gitu aja. Ada beberapa perangkat yang dilewatin dulu.
+
+(+) Modem / ONT : Perangkat yang nerjemahin sinyal dari ISP (yang bentuknya macem-macem, bisa cahaya di fiber optik, bisa sinyal listrik di kabel koaksial atau telepon) jadi sinyal digital yang bisa dibaca sama perangkat kita, dan sebaliknya. Kotak wifi di rumah yang lampunya kedap-kedip itu sebenarnya gabungan beberapa perangkat sekaligus, salah satunya ya modem ini.
+
+(+) Router : Penghubung antar jaringan. Jaringan rumah kita (laptop, HP, TV) itu satu "dunia kecil", internet itu dunia lain, router yang mutusin ke mana paket data harus pergi lewat tabel routing-nya. Router juga yang ngasih IP otomatis ke tiap device (DHCP) dan yang bikin banyak device di rumah bisa numpang satu IP publik dari ISP (NAT).
+
+(+) Switch : Penghubung antar perangkat dalam satu jaringan yang sama. Kalau router itu gerbang antar jaringan, switch itu kayak resepsionis di dalam gedung yang sama. Dia punya tabel kecil yang nyatet MAC address tiap device nyolok di port mana, jadi data cuma dikirim ke port yang emang dituju, nggak disebar ke semua port kayak hub jaman dulu.
+
+(+) Access Point (AP) : Yang nerjemahin dunia kabel ke dunia wireless. Switch dan router kerjanya lewat kabel LAN, AP nambahin kemampuan biar device bisa nyambung pake sinyal radio (wifi), terus diterusin ke switch/router kayak biasa.
+
+Jadi kalau digambar alurnya kira-kira: HP kita → sinyal radio → AP → kabel → switch → router → ISP → baru ke internet.
+
 
 
 
