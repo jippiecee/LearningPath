@@ -62,6 +62,9 @@ Tadi kita udah tau ada Request-Response Cycle, tapi data itu nggak langsung lomp
 
 Jadi kalau digambar alurnya kira-kira: HP kita → sinyal radio → AP → kabel → switch → router → ISP → baru ke internet.
 
+<img width="750" height="422" alt="image-13" src="https://github.com/user-attachments/assets/bef1f390-6b09-4e3a-b1b6-6c326874de90" />
+
+*notes : hub itu cuman swtich versi tolol dan ga guna di era skrg jadi skip aje*
 
 
 
