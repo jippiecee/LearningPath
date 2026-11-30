@@ -21,7 +21,7 @@ Bagi yang membaca dokumentasi ini, kalian di bebaskan untuk belajar, mengkritik,
 
 (+) Server : Perangkat atau sistem yang menyediakan layanan atau media yang bisa di akses oleh Client
 
-(+) Client : Perangkat yang memintan layanan ada sumber daya dari server
+(+) Client : Perangkat yang memintan layanan atau sumber daya dari server
 
 (+) Request : Aktivitas yang dilakukan client ketika meminta data, atau memberi perintah ke server
 
