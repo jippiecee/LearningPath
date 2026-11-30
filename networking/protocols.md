@@ -6,8 +6,8 @@ Kalau catatan sebelumnya ngebahas perangkat fisik yang dilewatin data, ini ngeba
 **HOW A REQUEST ACTUALLY TRAVELS**
 
 Jadi abis kita tau ada perangkat-perangkat yang dilewatin data (modem, router, switch, AP), 
-sekarang kita bedah apa yang sebenarnya kejadian pas kita ketik `instagram.com` di address bar terus Enter.
-Ternyata ada beberapa tahap yang jalan satu-satu sebelum akhirnya halaman itu muncul di layar kita.
+sekarang kita cari tau apa yang sebenarnya terjadi pas kita ketik `instagram.com` di address bar terus Enter.
+Ternyata ada beberapa tahap yg jalan satu-satu sebelum akhirnya halaman itu muncul di layar kita.
 
 **#1 DNS — nyari alamatnya dulu**
 
