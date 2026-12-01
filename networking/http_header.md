@@ -83,6 +83,7 @@ sama seperti tadi, tida semua field pasti muncul dalam Request Header, semua ber
 *penjelasan yang mungkin akan berguna*
 
 **Cookie**
+
 pernah gasi kamu login instagram di browser dan ga perlu login lagi setelahnya?
 itu bisa terjadi karena cookie
 
