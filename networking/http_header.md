@@ -18,7 +18,7 @@ dalam HTTP header ini, terdapat banyak field yang masing masing berfungsi untuk 
   
 nah hari ini aku akan mencatatat beberapa field yang menurut ku penting untuk diingat kedepan nya
 
-*note: aku akan menggunakana beberapa fitur linux untuk mempermudah pembelajaran kita hari ini*
+*note: aku akan menggunakan beberapa fitur linux untuk mempermudah pembelajaran kita hari ini*
 
 kita akan mencoba untuk mengakses instagarm.com melalui terminal linux, dengan ini kita bisa mendapatkan informasi mengenai 2 HTTP Header pada proses tersebut
 
@@ -27,8 +27,8 @@ lakukan ini di linux untuk mengakses informasi tertentu :
 *Curl -I instagram.com* - memberikan informasi tentang rensponse header
 
 *Curl -v instagram.com - memberikan informasi tentang keduanya*
-Request header akan ditandai dengan tanda < 
-Rensponse header akan ditandai dengan tanda > 
+Request header akan ditandai dengan tanda > 
+Rensponse header akan ditandai dengan tanda <
 
 <img width="738" height="472" alt="Screenshot from 2026-12-01 20-01-50" src="https://github.com/user-attachments/assets/7b812ce2-c42b-4318-a906-ac91aa92b5fd" />
 
