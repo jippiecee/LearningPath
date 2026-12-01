@@ -1,0 +1,30 @@
+
+*11226*
+
+Pada catatan sebelumnya, kita udah membahas bagaimana proses perangkat bertukar informasi pada jaringan, yang dimulai dari perubahan domain pada dns sampai akhirnya device mengirim HTTP request. Di catatan ini aku akan membahas lebih dalam mengenai protocol HTTP
+
+**HTTP PROTOCOL**
+jadi simpel nya HTTP merupakan aturan atau protokol yang mengatur bagaimana Client ( Device ) dan server saling bertukar informasi atau data 
+
+nah dalam protokol ini, ada bagian ayng disebut sebagai **HTTP HEADER**
+pada dasarnya header memiliki informasi tambahan mengenai proses pertukaran data yang sedang berlangsung 
+
+dalam HTTP header ini, terdapat banyak field yang masing masing berfungsi untuk menjelaskan informasi tertentu dalam komunkasi antar jaringan
+
+**HTTP HEADER** biasanya dibagi menjadi dua 
+- Request header : Berisi informasi tambahan yang dikirim client menuju server melalui http request. 
+- Response header : berisi informasi tambahan yang dikirimkan oleh server kepada client melalui *HTTP response*
+  
+nah hari ini aku akan mencatatat beberapa field yang menurut ku penting untuk diingat kedepan nya
+
+*note: saya akan menggunakana beberapa fitur linux untuk mempermudah pembelajaran kita hari ini*
+
+kita akan mencoba untuk mengakses instagarm.com melalui terminal linux, dengan ini kita bisa mendapatkan informasi mengenai 2 HTTP Header pada proses tersebut
+
+lakukan ini di linux untuk mengakses informasi tertentu :
+
+*Curl -I instagram.com* - memberikan informasi tentang rensponse header
+*Curl -v instagram.com - memberikan informasi tentang keduanya*
+Request header akan ditandai dengan tanda < 
+Rensponse header akan ditandai dengan tanda > 
+
