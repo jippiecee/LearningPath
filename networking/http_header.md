@@ -17,13 +17,14 @@ dalam HTTP header ini, terdapat banyak field yang masing masing berfungsi untuk 
   
 nah hari ini aku akan mencatatat beberapa field yang menurut ku penting untuk diingat kedepan nya
 
-*note: saya akan menggunakana beberapa fitur linux untuk mempermudah pembelajaran kita hari ini*
+*note: aku akan menggunakana beberapa fitur linux untuk mempermudah pembelajaran kita hari ini*
 
 kita akan mencoba untuk mengakses instagarm.com melalui terminal linux, dengan ini kita bisa mendapatkan informasi mengenai 2 HTTP Header pada proses tersebut
 
 lakukan ini di linux untuk mengakses informasi tertentu :
 
 *Curl -I instagram.com* - memberikan informasi tentang rensponse header
+
 *Curl -v instagram.com - memberikan informasi tentang keduanya*
 Request header akan ditandai dengan tanda < 
 Rensponse header akan ditandai dengan tanda > 
