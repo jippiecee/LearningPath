@@ -7,6 +7,7 @@ Pada catatan sebelumnya, kita udah membahas bagaimana proses perangkat bertukar 
 jadi simpel nya HTTP merupakan aturan atau protokol yang mengatur bagaimana Client ( Device ) dan server saling bertukar informasi atau data 
 
 nah dalam protokol ini, ada bagian ayng disebut sebagai **HTTP HEADER**
+
 pada dasarnya header memiliki informasi tambahan mengenai proses pertukaran data yang sedang berlangsung 
 
 dalam HTTP header ini, terdapat banyak field yang masing masing berfungsi untuk menjelaskan informasi tertentu dalam komunkasi antar jaringan
@@ -28,4 +29,9 @@ lakukan ini di linux untuk mengakses informasi tertentu :
 *Curl -v instagram.com - memberikan informasi tentang keduanya*
 Request header akan ditandai dengan tanda < 
 Rensponse header akan ditandai dengan tanda > 
+
+<img width="735" height="490" alt="Screenshot from 2026-12-01 19-58-38" src="https://github.com/user-attachments/assets/1c286aaa-13ab-4f0f-a089-9e606050b4fc" />
+
+seperti yang bisa kalian liat digambar, ini merupakan kedua informasi mengenai Request Header dan Response Header
+kita akan mulai membahas field pada Request header terlebih dahulu 
 
