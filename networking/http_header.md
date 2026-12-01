@@ -37,3 +37,7 @@ Rensponse header akan ditandai dengan tanda >
 seperti yang bisa kalian liat digambar, ini merupakan kedua informasi mengenai Request Header dan Response Header
 kita akan mulai membahas field pada Request header terlebih dahulu 
 
+- Host: Instagram.com : menunjukkan alamat domain server yang ingin dituju oleh client, yaitu Instagram.com.
+- User-Agent: curl/8.5.0 : Menunjukkan aplikasi atau tool yang digunakan oleh client untuk mengirimkan request, yaitu cURL versi 8.5.0.
+- Accept: Menunjukkan bahwa client dapat menerima semua jenis format konten dari server.
+
