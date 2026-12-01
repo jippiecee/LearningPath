@@ -58,6 +58,33 @@ Perlu diingat bahwa field-field tersebut tidak selalu muncul dalam setiap Reques
 
 <img width="739" height="489" alt="Screenshot from 2026-12-01 20-10-36" src="https://github.com/user-attachments/assets/d56b90dc-78cf-4d7e-bf3d-a250feccf4e5" />
 
-nah sekarang kita akan membahas field pada response header
+nah sekarang kita akan membahas field pada Response Header
+Pada gambar di atas, terdapat beberapa field pada Response Header, yaitu:
 
+- **HTTP/1.1 301 Moved Permanently:** Menunjukkan status respons dari server. Kode 301 berarti alamat yang diminta telah dipindahkan secara permanen ke alamat lain.
+- **Location:** Menunjukkan alamat URL baru yang menjadi tujuan pengalihan (redirect), yaitu https://instagram.com/.
+- **Content-Type:** Menunjukkan jenis format konten yang dikirimkan oleh server kepada client, misalnya text/plain, application/json, atau text/html.
+- **Server:** Menunjukkan informasi mengenai software atau server yang menangani request, pada contoh di atas yaitu proxygen-bolt.
+- **Date:** Menunjukkan tanggal dan waktu ketika server memberikan respons.
+- **Connection:** Menunjukkan status koneksi antara client dan server. Pada contoh di atas menggunakan keep-alive, yang berarti koneksi tetap dipertahankan agar dapat digunakan kembali.
+- **Content-Length:** Menunjukkan ukuran atau panjang isi respons (response body) dalam satuan byte. Pada contoh di atas nilainya 0, yang berarti tidak ada isi respons yang dikirimkan.
 
+Sebenarnya, masih ada beberapa field lain yang penting untuk diingat dalam Response Header, meskipun tidak muncul pada contoh di atas. Beberapa field tersebut antara lain:
+
+- **Set-Cookie:** Digunakan oleh server untuk mengirimkan cookie kepada client, biasanya untuk menyimpan informasi sesi atau preferensi pengguna.
+- **Cache-Control:** Digunakan untuk mengatur bagaimana browser atau cache menyimpan dan menggunakan kembali respons dari server.
+- **Expires:** Menunjukkan tanggal dan waktu kapan suatu respons dianggap kedaluwarsa sehingga tidak lagi dapat digunakan dari cache.
+- **ETag:** Merupakan identifier atau penanda unik dari suatu resource yang digunakan untuk mengetahui apakah konten tersebut mengalami perubahan.
+- **Last-Modified:** Menunjukkan kapan terakhir kali suatu resource diubah pada server.
+- **Access-Control-Allow-Origin:** Digunakan untuk menentukan origin atau domain mana yang diperbolehkan mengakses resource dari server melalui mekanisme CORS.
+
+sama seperti tadi, tida semua field pasti muncul dalam Request Header, semua bergantung pada konfigurasi server, jenis request client, dan kebetuhan bersama 
+
+*penjelasan yang mungkin akan berguna*
+
+**Cookie**
+pernah gasi kamu login instagram di browser dan ga perlu login lagi setelahnya?
+itu bisa terjadi karena cookie
+
+Cookie merupakan data kecil yang disimpan oleh browser dan dapat dikirimkan kembali ke server melalui HTTP Request. Biasanya cookie digunakan untuk menyimpan informasi sesi login, preferensi pengguna, dan informasi lainnya.
+Pada Response Header, server dapat mengirimkan cookie kepada browser menggunakan field Set-Cookie. Nantinya, browser akan menyimpan cookie tersebut dan mengirimkannya kembali kepada server melalui field Cookie ketika melakukan request berikutnya.
