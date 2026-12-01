@@ -41,3 +41,24 @@ kita akan mulai membahas field pada Request header terlebih dahulu
 - User-Agent: curl/8.5.0 : Menunjukkan aplikasi atau tool yang digunakan oleh client untuk mengirimkan request, yaitu cURL versi 8.5.0.
 - Accept: Menunjukkan bahwa client dapat menerima semua jenis format konten dari server.
 
+
+Sebenarnya, ada lebih dari 3 field penting yang perlu diingat dalam Request Header. Namun, field lainnya tidak muncul pada contoh di atas karena kita hanya menggunakan perintah curl -v dengan request sederhana tanpa menambahkan header tambahan secara manual.
+
+Beberapa field lain yang mungkin muncul dan perlu diingat pada Request Header, antara lain:
+
+Authorization: Digunakan untuk mengirimkan informasi autentikasi, seperti token atau kredensial, agar server dapat memverifikasi identitas client.
+
+Cookie: Digunakan untuk mengirimkan data cookie yang tersimpan pada client kepada server, biasanya untuk mempertahankan sesi pengguna.
+
+Content-Type: Menunjukkan jenis format data yang dikirimkan oleh client kepada server, misalnya application/json.
+
+Content-Length: Menunjukkan ukuran atau panjang data yang dikirimkan oleh client dalam satuan byte.
+
+Referer: Menunjukkan alamat halaman sebelumnya yang menjadi asal client melakukan request.
+
+Accept-Encoding: Menunjukkan jenis metode kompresi respons yang dapat diterima oleh client, seperti gzip atau br.
+
+Accept-Language: Menunjukkan preferensi bahasa yang diinginkan oleh client ketika menerima respons dari server.
+
+Perlu diingat bahwa field-field tersebut tidak selalu muncul dalam setiap Request Header. Keberadaannya bergantung pada jenis request, aplikasi yang digunakan, serta kebutuhan komunikasi antara client dan server.
+
