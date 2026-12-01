@@ -46,19 +46,18 @@ Sebenarnya, ada lebih dari 3 field penting yang perlu diingat dalam Request Head
 
 Beberapa field lain yang mungkin muncul dan perlu diingat pada Request Header, antara lain:
 
-Authorization: Digunakan untuk mengirimkan informasi autentikasi, seperti token atau kredensial, agar server dapat memverifikasi identitas client.
-
-Cookie: Digunakan untuk mengirimkan data cookie yang tersimpan pada client kepada server, biasanya untuk mempertahankan sesi pengguna.
-
-Content-Type: Menunjukkan jenis format data yang dikirimkan oleh client kepada server, misalnya application/json.
-
-Content-Length: Menunjukkan ukuran atau panjang data yang dikirimkan oleh client dalam satuan byte.
-
-Referer: Menunjukkan alamat halaman sebelumnya yang menjadi asal client melakukan request.
-
-Accept-Encoding: Menunjukkan jenis metode kompresi respons yang dapat diterima oleh client, seperti gzip atau br.
-
-Accept-Language: Menunjukkan preferensi bahasa yang diinginkan oleh client ketika menerima respons dari server.
+- **Authorization:** Digunakan untuk mengirimkan informasi autentikasi seperti token atau kredensial agar server dapat memverifikasi identitas client.
+- **Cookie:** Digunakan untuk mengirimkan data cookie dari client kepada server, biasanya untuk mempertahankan sesi pengguna.
+- **Content-Type:** Menunjukkan jenis format data yang dikirimkan oleh client kepada server, misalnya application/json.
+- **Content-Length:** Menunjukkan ukuran atau panjang data yang dikirimkan oleh client dalam satuan byte.
+- **Referer:** Menunjukkan alamat halaman sebelumnya yang menjadi asal client melakukan request.
+- **Accept-Encoding:** Menunjukkan jenis metode kompresi respons yang dapat diterima oleh client, seperti gzip atau br.
+- **Accept-Language:** Menunjukkan preferensi bahasa yang diinginkan oleh client ketika menerima respons dari server.
 
 Perlu diingat bahwa field-field tersebut tidak selalu muncul dalam setiap Request Header. Keberadaannya bergantung pada jenis request, aplikasi yang digunakan, serta kebutuhan komunikasi antara client dan server.
+
+<img width="739" height="489" alt="Screenshot from 2026-12-01 20-10-36" src="https://github.com/user-attachments/assets/d56b90dc-78cf-4d7e-bf3d-a250feccf4e5" />
+
+nah sekarang kita akan membahas field pada response header
+
 
