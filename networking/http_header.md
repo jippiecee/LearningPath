@@ -30,7 +30,8 @@ lakukan ini di linux untuk mengakses informasi tertentu :
 Request header akan ditandai dengan tanda < 
 Rensponse header akan ditandai dengan tanda > 
 
-<img width="734" height="491" alt="Screenshot from 2026-12-01 20-00-20" src="https://github.com/user-attachments/assets/9592f876-1540-438e-a1b6-1dc3a0f23edd" />
+<img width="738" height="472" alt="Screenshot from 2026-12-01 20-01-50" src="https://github.com/user-attachments/assets/7b812ce2-c42b-4318-a906-ac91aa92b5fd" />
+
 
 
 seperti yang bisa kalian liat digambar, ini merupakan kedua informasi mengenai Request Header dan Response Header
